@@ -23,3 +23,10 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /optimize
 ## License
 MIT
 
+### 3. Rust Node RPC Probe (`tools/mfc-rpc-probe/`)
+Lightweight Rust CLI utility querying local Substrate JSON-RPC (`system_health`, `chain_getHeader`, `mfc_powWork`, `state_getStorage`) and decoding SCALE-encoded free balances:
+```bash
+cd tools/mfc-rpc-probe && cargo run -- http://127.0.0.1:9944
+```
+### 4. Windows + WSL2 Setup Guide (`docs/WSL2-SETUP.md`)
+Step-by-step instructions for 24/7 WSL2 background node operation (`vmIdleTimeout=-1`), P2P port forwarding (`30333`), and `build.bat` one-click compilation.
